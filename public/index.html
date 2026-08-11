@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bangalore Pincode Explorer</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <h1>📍 Bangalore Pincode Explorer</h1>
+      <p>Look up any Bengaluru pincode to find its area &mdash; or search by area name.</p>
+    </header>
+
+    <main class="card">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="pincode">Search by Pincode</button>
+        <button class="tab-btn" data-tab="area">Search by Area</button>
+      </div>
+
+      <div class="tab-panel" id="panel-pincode">
+        <div class="search-row">
+          <input id="pincodeInput" type="text" maxlength="6" placeholder="e.g. 560034" inputmode="numeric" />
+          <button id="pincodeBtn">Search</button>
+        </div>
+      </div>
+
+      <div class="tab-panel hidden" id="panel-area">
+        <div class="search-row">
+          <input id="areaInput" type="text" placeholder="e.g. Koramangala" />
+          <button id="areaBtn">Search</button>
+        </div>
+      </div>
+
+      <div id="status"></div>
+      <div id="results" class="results"></div>
+    </main>
+
+    <section class="browse">
+      <h2>Browse all pincodes</h2>
+      <div id="allList" class="grid"></div>
+    </section>
+
+    <footer>
+      <p>Data is a curated sample of Bengaluru postal codes for demo purposes. Built with Node.js (no frameworks) + vanilla JS.</p>
+    </footer>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "bangalore-pincode-explorer",
+  "version": "1.0.0",
+  "description": "Full-stack app to look up Bangalore pincodes and area names",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT"
+}
